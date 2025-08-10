@@ -21,7 +21,7 @@ body {
 }
 
 .bg-sec {
-    background-image: url("images/image1.png");
+    background-image: url("images/image1.webp");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -60,7 +60,7 @@ h2 {
 }
 
 .bg-sec-2 {
-    background-image: url("./images/image2.png");
+    background-image: url("./images/image2.webp");
     height: 60vh;
     background-position: top;
 }
@@ -84,7 +84,7 @@ h2 {
 }
 
 .bg-sec-3 {
-    background-image: url("./images/image3.png");
+    background-image: url("./images/image3.webp");
 }
 
 @media (max-width: 1100px) {
