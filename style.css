@@ -110,7 +110,7 @@ h2 {
 
 @media(max-width: 450px) {
     html {
-        font-size: 35%;
+        font-size: 38%;
     }
 
     .text-sec-1 {
@@ -123,6 +123,6 @@ h2 {
     }
 
     h1 {
-        font-size: 4rem;
+        font-size: 5rem;
     }
 }
